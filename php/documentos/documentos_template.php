@@ -45,8 +45,8 @@ foreach ($documentosPorFase as $categorias) {
     <link rel="stylesheet" href="lib/bootstrap/css/bootstrap@5.3.0.min.css">
     <link rel="stylesheet" href="css/tema-pgom.css?v=pgom-estados-20261113-4">
     <link rel="stylesheet" href="lib/bootstrap/css/bootstrap-icons.css">
-    <link rel="stylesheet" href="css/portal.css?v=<?= (int)@filemtime(dirname(__DIR__, 2) . '/css/portal.css') ?>">
-    <link rel="stylesheet" href="css/documentos.css?v=<?= (int)@filemtime(dirname(__DIR__, 2) . '/css/documentos.css') ?>">
+    <link rel="stylesheet" href="css/portal.css?v=tema-municipal-4-<?= (int)@filemtime(dirname(__DIR__, 2) . '/css/portal.css') ?>">
+    <link rel="stylesheet" href="css/documentos.css?v=tema-municipal-4-<?= (int)@filemtime(dirname(__DIR__, 2) . '/css/documentos.css') ?>">
 </head>
 <body
     class="portal-page portal-documents-page portal-loading"
